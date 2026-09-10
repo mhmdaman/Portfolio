@@ -10,7 +10,7 @@ export const profile = {
   location: "India",
   email: "poovathaman03@gmail.com",
   available: true,
-  bio: "I’m a second-year engineering student majoring in Cyber Security, but my main focus is on development and database management. I enjoy building web apps, working with data, and creating automation tools that solve real problems. Cyber Security shapes how I approach everything I build, helping me think about reliability and edge cases. I’m also working towards competitive programming goals like ICPC, improving my problem-solving skills along the way.",
+  bio: "I’m a third-year engineering student majoring in Cyber Security, but my main focus is on development and database management. I enjoy building web apps, working with data, and creating automation tools that solve real problems. Cyber Security shapes how I approach everything I build, helping me think about reliability and edge cases. I’m also working towards competitive programming goals like ICPC, improving my problem-solving skills along the way.",
   longBio: "I’m an engineering student exploring where development, databases, and security meet. I didn’t start with a clear plan—just curiosity and a habit of trying to build things on my own. What began as small experiments slowly turned into a genuine interest in creating tools that actually solve problems.\n\nMost of my time now goes into building—web apps, automation scripts, and systems that are structured, efficient, and reliable. I enjoy working with data, trying out new stacks, and breaking things down to understand how they work under the hood. Security naturally became part of that journey, shaping how I think about edge cases, system behavior, and writing code that holds up beyond just the happy path.\n\nOutside of coding, I spend time sketching ideas, refining designs, and analyzing how real-world apps are built and scaled, always looking for ways to improve how I build and think.",
   heroImage: "/profile.png",
   resumeUrl: "#",
@@ -31,9 +31,9 @@ export const interests = [
 ];
 
 export const stats = [
-  { label: "Year of Study", value: "2nd" },
+  { label: "Year of Study", value: "3rd" },
   { label: "Projects Built", value: "10+" },
-  { label: "Certifications", value: "01" },
+  { label: "Certifications", value: "02" },
   { label: "Tech Stacks", value: "10+" }
 ];
 

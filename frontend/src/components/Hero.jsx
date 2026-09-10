@@ -96,7 +96,7 @@ const Hero = () => {
         <div className="mt-20 grid grid-cols-2 md:grid-cols-4 gap-6 border-t border-neutral-800 pt-8">
           {[
             ["Focus", "Full-stack dev"],
-            ["Studying", "B.Tech CSE-CY (2nd year)"],
+            ["Studying", "B.Tech CSE-CY (3rd year)"],
             ["Status", "Open to work"],
             ["Alias", "grumpyduck"]
           ].map(([k, v]) => (
