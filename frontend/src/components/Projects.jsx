@@ -1,6 +1,6 @@
 import React from "react";
-import { ArrowUpRight } from "lucide-react";
-import { projects } from "../data/mock";
+import { ArrowUpRight, Github } from "lucide-react";
+import { profile, projects } from "../data/mock";
 
 const Projects = () => {
   return (
@@ -52,6 +52,19 @@ const Projects = () => {
             </a>
           ))}
         </div>
+
+        <p className="mt-10 text-center text-sm md:text-base text-neutral-400">
+          To see more of my work, please check out my{" "}
+          <a
+            href={profile.socials.github}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1 text-neutral-100 underline decoration-neutral-600 underline-offset-4 transition-colors hover:text-white hover:decoration-white"
+          >
+            GitHub profile <Github size={15} aria-hidden="true" />
+          </a>
+          .
+        </p>
       </div>
     </section>
   );
