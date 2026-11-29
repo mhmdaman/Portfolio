@@ -1,1 +1,1 @@
-checki it out : mhmdaman.netlify.app
+Check it out : https://mhmdaman.netlify.app/
